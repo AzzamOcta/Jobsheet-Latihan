@@ -46,7 +46,6 @@ public class Internet09 {
 
         rata = hitungRataRata(hasilUji, jumlahGagal);
         System.out.print("Rata rata kecepatan interner: " + rata + "\nStatus: ");
-
         tentukanStatus(rata);
 
     }
